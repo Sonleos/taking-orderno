@@ -1,0 +1,65 @@
+# ---------------------------------------------------------------------------
+# Registros y archivos del sistema
+# ---------------------------------------------------------------------------
+*.log
+.DS_Store
+Thumbs.db
+
+# ---------------------------------------------------------------------------
+# Entorno y secretos (NUNCA commitear)
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+/auth.json
+.phpactor.json
+
+# Configuración local de asistentes/IDE
+/.claude/settings.local.json
+/.codex
+/.cursor/
+/.idea
+/.nova
+/.vscode
+/.zed
+
+# ---------------------------------------------------------------------------
+# Dependencias y build
+# ---------------------------------------------------------------------------
+/vendor
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/public/fonts-manifest.dev.json
+
+# ---------------------------------------------------------------------------
+# Base de datos local (SQLite de desarrollo/pruebas)
+# ---------------------------------------------------------------------------
+/database/*.sqlite
+/database/*.sqlite3
+/database/*.sqlite-journal
+/database/*.sqlite-wal
+/database/*.sqlite-shm
+
+# ---------------------------------------------------------------------------
+# Caché, cobertura y resultados de pruebas
+# ---------------------------------------------------------------------------
+/.phpunit.cache
+/.phpunit.result.cache
+/tests/_output
+/coverage
+/.coverage
+*.coverage
+htmlcov/
+
+# ---------------------------------------------------------------------------
+# Claves y almacenamiento
+# ---------------------------------------------------------------------------
+/storage/*.key
+/storage/pail
+
+_ide_helper.php
+_ide_helper_models.php
+Homestead.json
+Homestead.yaml
